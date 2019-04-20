@@ -35,3 +35,4 @@ Vue.js教程推荐：2019最新的5个vue.js视频教程精选: http://www.php.c
 十分钟上手-搭建vue2.0开发环境（新手教程一）:https://www.jianshu.com/p/0c6678671635
 Vue2全家桶之一：vue-cli（vue脚手架）超详细教程:https://www.jianshu.com/p/32beaca25c0d
 包学会之浅入浅出Vue.js：开学篇： https://cloud.tencent.com/developer/article/1020337
+Vue.js 2.0 快速上手精华梳理： https://blog.csdn.net/sinat_17775997/article/details/77824878
