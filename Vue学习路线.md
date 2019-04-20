@@ -28,3 +28,10 @@ Welcome to the vue-land wiki!
 链接：https://www.jianshu.com/p/486c7ed3728f
 来源：简书
 简书著作权归作者所有，任何形式的转载都请联系作者获得授权并注明出处。
+
+附vue教程：
+Vue.js教程推荐：2019最新的5个vue.js视频教程精选: http://www.php.cn/toutiao-410615.html
+我从未见过如此简洁易懂的Vue教程: https://www.jianshu.com/p/b544091c3d67
+十分钟上手-搭建vue2.0开发环境（新手教程一）:https://www.jianshu.com/p/0c6678671635
+Vue2全家桶之一：vue-cli（vue脚手架）超详细教程:https://www.jianshu.com/p/32beaca25c0d
+包学会之浅入浅出Vue.js：开学篇： https://cloud.tencent.com/developer/article/1020337
