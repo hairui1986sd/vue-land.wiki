@@ -15,13 +15,13 @@ vue：Vue.js是一套构建用户界面的渐进式框架。Vue 只关注视图�
 
 设置全局模块存放位置和缓存文件夹。在nodejs安装路径下，新建npm_installed和npm_cache两个文件夹。
 
-设置缓存文件夹：`npm config set cache "D:\Program Files\nodejs\npm_cache"`  ** 一定注意：此处路径不对，路径中不能有空格！！！**
+设置缓存文件夹：`npm config set cache "D:\Developer\nodejs\node_cache"`  ** 一定注意：此处路径不对，路径中不能有空格！！！**
 
-设置全局模块存放路径：npm config set prefix "D:\Program Files\nodejs\npm_installed"
+设置全局模块存放路径：npm config set prefix "D:\Developer\nodejs\node_installed"
 
-后续使用命令：npm install xxx -g 安装的包都会在D:\Program Files\nodejs\npm_installed目录中。
+后续使用命令：npm install xxx -g 安装的包都会在D:\Developer\nodejs\node_installed目录中。
 
-设置环境变量（重要）：将D:\Program Files\nodejs\npm_installed加入到path环境变量中，可以使得在任意目录下都可以使用cnpm、vue等命令，而不需要输入全路径，因为cnpm、vue等命令安装在这个目录下。
+设置环境变量（重要）：将D:\Developer\nodejs\node_installed加入到path环境变量中，可以使得在任意目录下都可以使用cnpm、vue等命令，而不需要输入全路径，因为cnpm、vue等命令安装在这个目录下。
 # 3. 安装cnpm或者设置淘宝镜像
 
 由于npm的有些资源被墙，为了更快更稳定,所以我们需要切换到淘宝的npm镜像——cnpm。
