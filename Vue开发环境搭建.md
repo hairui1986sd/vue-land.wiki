@@ -133,10 +133,21 @@ static：一般用于存放静态资源，如图片，字体等；
 
 
 
+# FAQ
 
+1. 使用命令：npm init webpack hello-vue创建vue项目时报如下错误：
 
+![](https://github.com/hairui1986sd/hello-world/blob/master/images/Image13.png)
 
+原因：因为npm_cache所在的目录有空格造成（D:\Program Files\nodejs\npm_cache\），应该算是npx的一个bug。
 
+解决方法：修改node cache的路径。
+
+查看node的cache所在路径：` npm config list`
+
+结果：cache = "D:\\Program Files\\nodejs\\npm_cache"
+
+修改node的cache路径：` npm config set cache "D:\Developer\nodejs\node_cache"`
 
 
 常用命令：
