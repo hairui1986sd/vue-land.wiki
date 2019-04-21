@@ -98,6 +98,18 @@ Setup e2e tests with Nightwatch? (Y/n) # 设置端到端测试，Nightwatch？ �
 装完成之后，项目目录下多了node_modules文件夹。
 项目目录结构如下：
 ![目录结构](https://github.com/hairui1986sd/hello-world/blob/master/images/Image-6.png)
+
+build：最终发布代码的存放位置；
+config：配置目录，包括端口号等，初学者可以使用默认的即可；
+node_modules：这是执行npm install后产生的，里面包含了Node.js和npm依赖的文件以及后续安装的第三方组件或者第三方功能。
+src：开发的主要目录，存放源代码，基本要做的事情都在这个目录里，该目录还包含了以下几个目录及文件：
+assets：放置一些图片，如：LOGO等；
+components：存放组件；
+App.vue：主文件，项目入口文件，也可以直接将组件写在这里，而不使用components目录（不建议这样做）；
+main.js：项目的核心文件；
+router：其中包含index.js，则是项目的路由；
+static：一般用于存放静态资源，如图片，字体等；
+.babelrc文件：用来设置转码的规则和插件的，一般不需要设置；
 # 6. 运行项目
 在项目目录下执行：
 
@@ -109,6 +121,15 @@ Setup e2e tests with Nightwatch? (Y/n) # 设置端到端测试，Nightwatch？ �
 
 **(PS：开发完成后执行npm run build会编译我们的源代码生成最终的发布代码，在dist目录下)**
 
+# 7. 浏览器安装Vue Devtools
+
+在使用 Vue 时，官方推荐在你的浏览器上安装 Vue Devtools。它允许你在一个更友好的界面中审查和调试 Vue 应用。 
+具体步骤就是： 
+1.先翻墙; 
+2.然后点Google Chrome的更多-更多工具-扩展程序，然后搜索Vue Devtools;(或者直接点击链接) 
+3.按照提示安装就行； 
+安装之后Chrome会出现图标，然后只要是Vue的网页，这个图标都会亮，然后你点开控制台（F12）之后就会显示
+点开Vue可以看到
 
 
 
