@@ -1,7 +1,7 @@
 Welcome to the vue-land wiki!
 收藏的一些vue相关文章
 
-包学会之浅入浅出Vue.js：开学篇：https://v  oud.tencent.com/developer/article/1020337
+包学会之浅入浅出Vue.js：开学篇：https://cloud.tencent.com/developer/article/1020337
 
 我从未见过如此简洁易懂的Vue教程：
 https://www.jianshu.com/p/b544091c3d67 
