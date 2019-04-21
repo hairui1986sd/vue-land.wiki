@@ -153,3 +153,5 @@ static：一般用于存放静态资源，如图片，字体等；
 常用命令：
 
 npm显示已安装的包：npm list -g --depth 0
+
+npm卸载全局包： npm uninstall xxx -g 
