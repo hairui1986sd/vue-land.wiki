@@ -15,7 +15,7 @@ vue：Vue.js是一套构建用户界面的渐进式框架。Vue 只关注视图�
 
 设置全局模块存放位置和缓存文件夹。在nodejs安装路径下，新建npm_installed和npm_cache两个文件夹。
 
-设置缓存文件夹：npm config set cache "D:\Program Files\nodejs\npm_cache"
+设置缓存文件夹：`npm config set cache "D:\Program Files\nodejs\npm_cache"`  ** 一定注意：此处路径不对，路径中不能有空格！！！**
 
 设置全局模块存放路径：npm config set prefix "D:\Program Files\nodejs\npm_installed"
 
