@@ -18,6 +18,13 @@
 
 在左侧插件栏搜索vscode-icons,安装即可；
 
+## Auto Close Tag
+
+自动补全html标签
+
+
+
+
 ## ESlint
 
 # Git配置
