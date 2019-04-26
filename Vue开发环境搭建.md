@@ -132,6 +132,15 @@ static：一般用于存放静态资源，如图片，字体等；
 点开Vue可以看到
 
 
+由于墙的原因，我们采用手动方式安装：
+`git clone https://github.com/vuejs/vue-devtools.git`
+`cd vue-devtools`
+`npm install (Or yarn install if you are using yarn as the package manager)`
+`npm run build`
+`Open Chrome extension page`
+`Check "developer mode"`
+`Click "load unpacked extension", and choose shells/chrome.`
+
 
 # FAQ
 
